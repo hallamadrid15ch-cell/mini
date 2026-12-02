@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VOXELCRAFT — 3D Survival</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="vignette"></div>
+<section id="mainMenu" class="screen">
+  <div class="menu-top"><span class="brand-mark">V</span><span>VOXELCRAFT <small>INFINITE WORLDS</small></span><span class="version">PURE WEBGL EDITION</span></div>
+  <div class="hero-copy"><div class="eyebrow"><i></i> YOUR WORLD. YOUR RULES.</div><h1>BUILD YOUR<br><em>OWN WORLD.</em></h1><p>Cheksiz tasavvur. Kubik olam. Sarguzasht endi boshlanadi.</p>
+    <div class="menu-actions"><button id="play" class="btn-primary"><span>▶</span> DUNYOGA KIRISH</button><button id="newWorld" class="btn-glass">＋ YANGI DUNYO</button></div>
+    <div class="feature-row"><span>✦ REAL-TIME 3D</span><span>◈ PROCEDURAL WORLD</span><span>⌁ SURVIVAL MODE</span></div>
+  </div>
+  <div class="menu-bottom"><span>WASD TO MOVE · MOUSE TO LOOK</span><span>© 2026 VOXELCRAFT STUDIOS</span></div>
+</section>
+<section id="pauseMenu" class="screen hidden">
+ <div class="pause-card"><div class="eyebrow">GAME PAUSED</div><h2>NAFAS ROSTLA.</h2><p>Sarguzasht seni kutmoqda.</p><button id="resume" class="btn-primary">DAVOM ETISH</button><button id="save" class="btn-glass">SAQLASH</button><button id="backMenu" class="btn-text">ASOSIY MENYU</button></div>
+</section>
+<section id="settings" class="screen hidden"><div class="pause-card"><div class="eyebrow">PREFERENCES</div><h2>SOZLAMALAR</h2><label>Grafika sifati <select id="quality"><option value="1">High</option><option value="0.7">Balanced</option><option value="0.45">Performance</option></select></label><label>Ko'rish masofasi <input id="renderDist" type="range" min="24" max="70" value="48"></label><button id="closeSettings" class="btn-primary">TAYYOR</button></div></section>
+<div id="hud" class="hidden">
+ <div class="hud-top"><div class="coords"><span class="dot"></span><span id="coords">X 0 · Y 0 · Z 0</span></div><div class="biome">✦ GREEN HIGHLANDS</div><button id="pauseBtn" class="pause-icon">Ⅱ</button></div>
+ <div class="crosshair"><i></i><b></b></div>
+ <div class="hud-bottom"><div class="vitals"><div class="hearts">♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥</div><div class="food">● ● ● ● ● ● ● ● ● ●</div></div><div id="hotbar" class="hotbar"></div><div class="hint">WASD <span>HARAKAT</span> &nbsp; SPACE <span>SAKRASH</span> &nbsp; SHIFT <span>YUGURISH</span><br>LMB <span>SINDIRISH</span> &nbsp; RMB <span>QO'YISH</span> &nbsp; E <span>INVENTAR</span></div></div>
+ <div id="toast"></div><div id="targetName"></div>
+</div>
+<div id="inventory" class="screen hidden"><div class="inventory-card"><div class="inventory-head"><div><div class="eyebrow">YOUR COLLECTION</div><h2>INVENTAR</h2></div><button id="closeInv">✕</button></div><p>Blokni tanlash uchun ustiga bosing.</p><div id="inventoryGrid"></div><div class="craft-row"><span>CRAFTING</span><button id="craftWood">🪵 → 4 TA TAHTA</button><button id="craftBrick">🧱 4 TA G'ISHT</button></div></div></div>
+<div id="loading"><div class="loader"></div><div class="load-title">VOXELCRAFT</div><span>OLAM YARATILMOQDA...</span></div>
+<script src="script.js"></script>
+</body></html>
